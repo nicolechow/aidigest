@@ -1,11 +1,13 @@
 {
-  "generatedAt": "2026-11-29T18:57:58.170Z",
+  "generatedAt": "2026-11-30T23:51:55.512Z",
   "lookbackHours": 168,
   "youtube": [],
   "stats": {
     "youtubeVideos": 0
   },
   "errors": [
-    "YouTube: No captions for \"Cooking in prison | Larry Lawton and Lex Fridman\" (GEM9h7x7b0Y)"
+    "YouTube: No captions for \"The three fruits puzzle\" (jDa0PE8k-5o)",
+    "YouTube: No captions for \"How to rob a jewelry store - former jewel thief explains | Larry Lawton and Lex Fridman\" (Msw-qeim7Co)",
+    "YouTube: No captions for \"Domu is AI that Negotiates\" (UkFAmZdftcw)"
   ]
 }
