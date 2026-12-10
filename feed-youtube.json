@@ -1,12 +1,13 @@
 {
-  "generatedAt": "2026-12-08T22:10:16.856Z",
+  "generatedAt": "2026-12-10T01:13:26.226Z",
   "lookbackHours": 168,
   "youtube": [],
   "stats": {
     "youtubeVideos": 0
   },
   "errors": [
-    "YouTube: No captions for \"How AI could kill all humans | Daniel Kokotajlo and Lex Fridman\" (MKX3kSzLhKw)",
-    "YouTube: No captions for \"The AI Helping America’s Biggest Homebuilders Build Faster\" (GIVoUb5nvVI)"
+    "YouTube: No captions for \"The music of 3blue1brown\" (tJM1wvycAXg)",
+    "YouTube: No captions for \"Nightmare scenario for future of AI | Daniel Kokotajlo and Lex Fridman\" (HSlxgT_ENqM)",
+    "YouTube: No captions for \"Formal: Building The Security Layer For AI Agents\" (wdxQsiol1Os)"
   ]
 }
