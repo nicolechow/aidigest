@@ -1,11 +1,8 @@
 {
-  "generatedAt": "2026-12-19T15:39:40.945Z",
+  "generatedAt": "2026-12-20T15:55:20.089Z",
   "lookbackHours": 168,
   "youtube": [],
   "stats": {
     "youtubeVideos": 0
-  },
-  "errors": [
-    "YouTube: No captions for \"Airtable’s Founder Is Building AI Teams for Small Businesses\" (Al3Qfuib04I)"
-  ]
+  }
 }
